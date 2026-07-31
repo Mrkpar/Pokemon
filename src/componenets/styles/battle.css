@@ -1,0 +1,27 @@
+.battle-container {
+  width: 900px;
+
+  margin: auto;
+
+  background: white;
+
+  border: 5px solid #ffcb05;
+
+  border-radius: 15px;
+
+  padding: 30px;
+}
+
+.battle-message {
+  background: #efefef;
+
+  border: 3px solid black;
+
+  padding: 20px;
+
+  margin: 20px 0;
+
+  font-size: 20px;
+
+  text-align: center;
+}

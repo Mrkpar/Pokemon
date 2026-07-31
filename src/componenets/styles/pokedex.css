@@ -1,0 +1,21 @@
+.pokemon-panel {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 30px;
+
+  padding: 20px;
+
+  background: #f6f6f6;
+
+  border-radius: 10px;
+}
+
+.pokemon-panel img {
+  width: 140px;
+
+  image-rendering: pixelated;
+}
