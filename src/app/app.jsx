@@ -1,20 +1,20 @@
 import React, { useEffect, useState } from "react";
-import HomePage from "./HomePage.jsx";
-import GameScreen from "./GameScreen.jsx";
+import HomePage from "../components/HomePage.jsx";
+import GameScreen from "../game/GameScreen.jsx";
 import {
   fetchPokemonTeam,
   findRandomPokemonAtLocation,
 } from "../../Services/PokeApi.js";
-import { STARTING_POKEMON_URLS } from "./data/staringPokemon.js";
-import { LOCATION_DIFFICULTY } from "./data/locationProgression.js";
+import { STARTING_POKEMON_URLS } from "../data/staringPokemon.js";
+import { LOCATION_DIFFICULTY } from "../data/locationProgression.js";
 import {
   createOwnedPokemon,
   createPlayerBattlePokemon,
   createWildBattlePokemon,
   getPokemonStat,
-} from "./utils/pokemon.js";
-import "./styles/Encounter.css";
-import { exportSaveFile, importSaveFile } from "./services/saveGame";
+} from "../components/utils/pokemon.js";
+import "../styles/Encounter.css";
+import { exportSaveFile, importSaveFile } from "../services/saveGame.js";
 
 function getSavedLocations(storageKey) {
   try {

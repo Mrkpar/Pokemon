@@ -3,8 +3,8 @@ import { useState } from "react";
 import { GAME_STATES } from "../../game/gameStates";
 import { playerPokemon } from "../../game/playerData";
 
-import Battle from "./Battle";
-import Victory from "./Victory";
+import Battle from "../battle/Battle";
+import Victory from "../battle/Victory";
 
 function Game({ enemyPokemon }) {
   const [gameState, setGameState] = useState(GAME_STATES.BATTLE);

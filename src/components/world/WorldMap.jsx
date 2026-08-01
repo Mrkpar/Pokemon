@@ -1,11 +1,11 @@
 import React, { useState } from "react";
 import LocationCard from "./LocationCard.jsx";
-import { MAP_POSITIONS } from "./data/mapPositions.js";
+import { MAP_POSITIONS } from "../../data/mapPositions.js";
 import {
   LOCATION_DIFFICULTY,
   isLocationUnlocked,
-} from "./data/locationProgression.js";
-import "./WorldMap.css";
+} from "../../data/locationProgression.js";
+import "../../styles/WorldMap.css";
 
 function WorldMap({
   locations,

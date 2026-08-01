@@ -1,7 +1,6 @@
-import Battle from "./game/Battle.jsx";
-import PokemonCenter from "./PokemonCenter.jsx";
-import PokemonSelection from "./PokemonSelection.jsx";
-import WorldMap from "./WorldMap.jsx";
+import PokemonSelection from "../components/pokemon/PokemonSelection.jsx";
+import WorldMap from "../components/world/WorldMap.jsx";
+import Battle from "./Battle.jsx";
 
 function GameScreen({
   locations,

@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import "./styles/HomePage.css";
+import "../styles/HomePage.css";
 
 const GAME_ERAS = [
   "Red / Green",

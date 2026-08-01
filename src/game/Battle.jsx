@@ -1,10 +1,10 @@
 import React, { useState } from "react";
-import { attackPokemon, isDefeated } from "./battleLogic";
-import { GAME_STATES } from "./gameStates";
-import HealthBar from "./HealthBar";
-import { animateExpGain } from "./logic/expGain";
-import { handleRun } from "./logic/run";
-import BattleResultModal from "./BattleResultModal.jsx";
+import { attackPokemon, isDefeated } from "../battle/logic/battleLogic.js";
+import { GAME_STATES } from "../battle/gameStates.js";
+import HealthBar from "../battle/HealthBar.jsx";
+import { animateExpGain } from "../battle/logic/expGain.js";
+import { handleRun } from "../battle/logic/run.js";
+import BattleResultModal from "../battle/BattleResultModal.jsx";
 
 function Battle({
   playerPokemon,

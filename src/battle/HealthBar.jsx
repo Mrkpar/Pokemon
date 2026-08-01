@@ -1,4 +1,4 @@
-import "./HealthBar.css";
+import "../styles/HealthBar.css";
 
 function HealthBar({ currentHP, maxHP }) {
   const safeMaxHP = maxHP > 0 ? maxHP : 1;

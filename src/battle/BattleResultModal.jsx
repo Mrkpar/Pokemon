@@ -1,5 +1,5 @@
 import React from "react";
-import "./BattleResultModal.css";
+import "../styles/BattleResultModal.css";
 
 function BattleResultModal({
   result,
